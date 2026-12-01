@@ -1,1 +1,1 @@
-{"v":1,"boat":"KEREMMA","mmsi":"227383420","fields":["t","lat","lon","sog","cog","hdg"],"months":["2026-10","2026-11"],"count":5707,"last":[1796081680,16.88471,-24.99623,0.4,125,null],"updated":1796082355}
+{"v":1,"boat":"KEREMMA","mmsi":"227383420","fields":["t","lat","lon","sog","cog","hdg"],"months":["2026-10","2026-11","2026-12"],"count":5708,"last":[1796083206,16.8848,-24.99638,0.1,null,null],"updated":1796083274}
